@@ -637,5 +637,14 @@
     "new": 0,
     "median_price_match": 6980.0,
     "median_unit_price": 61.4
+  },
+  {
+    "date": "2026-12-05",
+    "total": 83,
+    "match": 36,
+    "near": 35,
+    "new": 3,
+    "median_price_match": 6980.0,
+    "median_unit_price": 61.77
   }
 ]
