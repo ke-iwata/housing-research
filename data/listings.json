@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T09:30:00+09:00",
-  "summary": "新着・値下げ・掲載終了はありませんでした（登録80件はすべて掲載継続）。三井のリハウスの中古で松島2丁目 5LDK・122㎡・6,500万円が条件に合いますが、賃貸中（入居者付き）のため登録していません。イチオシは引き続き新堀2丁目 131㎡（6,998万円・◎）と篠崎町4丁目 117.95㎡（5,890万円）です。",
+  "updated_at": "2026-12-24T09:30:00+09:00",
+  "summary": "新着・値下げはありませんでした。南小岩6丁目 109.5㎡（惜しい）はSUUMOの掲載が消え、今日は見つかりませんでした（1回目）。イチオシは引き続き新堀2丁目 131㎡（6,998万円・◎）と篠崎町4丁目 117.95㎡（5,890万円）です。",
   "source_status": {
     "LIFULL HOME'S": "ok",
     "アットホーム": "ok",
@@ -42,7 +42,7 @@
       "status": "match",
       "grade": "○",
       "first_seen": "2026-09-25",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-09-25",
@@ -85,7 +85,7 @@
       "status": "reference",
       "grade": null,
       "first_seen": "2026-09-25",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-09-25",
@@ -136,7 +136,7 @@
       "status": "reference",
       "grade": null,
       "first_seen": "2026-09-25",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-09-25",
@@ -199,7 +199,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-09-25",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-09-25",
@@ -270,7 +270,7 @@
       "status": "match",
       "grade": "△",
       "first_seen": "2026-09-25",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-09-25",
@@ -321,7 +321,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-09-25",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-09-25",
@@ -372,7 +372,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-09-25",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-09-25",
@@ -431,7 +431,7 @@
       "status": "reference",
       "grade": null,
       "first_seen": "2026-09-25",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-09-25",
@@ -486,7 +486,7 @@
       "status": "match",
       "grade": "○",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -525,7 +525,7 @@
       "status": "match",
       "grade": "○",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -580,7 +580,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -639,7 +639,7 @@
       "status": "match",
       "grade": "○",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -718,7 +718,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -773,7 +773,7 @@
       "status": "match",
       "grade": "◎",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -828,7 +828,7 @@
       "status": "match",
       "grade": "○",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -883,7 +883,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -934,7 +934,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -993,7 +993,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -1048,7 +1048,7 @@
       "status": "match",
       "grade": "○",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -1107,7 +1107,7 @@
       "status": "match",
       "grade": "○",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -1162,7 +1162,7 @@
       "status": "match",
       "grade": "△",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -1209,7 +1209,7 @@
       "status": "match",
       "grade": "○",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -1248,7 +1248,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -1291,7 +1291,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -1330,7 +1330,7 @@
       "status": "match",
       "grade": "◎",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -1352,7 +1352,7 @@
     {
       "grade": null,
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -1415,7 +1415,7 @@
     {
       "grade": "○",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -1450,7 +1450,7 @@
     {
       "grade": "○",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -1485,7 +1485,7 @@
     {
       "grade": null,
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -1532,7 +1532,7 @@
     {
       "grade": null,
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -1576,7 +1576,7 @@
       "bus": null,
       "grade": "○",
       "first_seen": "2026-09-27",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-09-27",
@@ -1615,7 +1615,7 @@
       "bus": "「北篠崎」停 徒歩6分（系統名は記載なし）",
       "grade": null,
       "first_seen": "2026-09-27",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-09-27",
@@ -1650,7 +1650,7 @@
       "bus": null,
       "grade": null,
       "first_seen": "2026-09-27",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-09-27",
@@ -1717,7 +1717,7 @@
       "bus": null,
       "grade": null,
       "first_seen": "2026-09-27",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-09-27",
@@ -1799,14 +1799,14 @@
       "note": "9/30 新着。延床100.59㎡が惜しい（延床のみ外れる）。土地103㎡・駐車2台・南側道路。篠崎駅圏で南篠崎町の隣。日建 第11期プレミアムガーデンコート篠崎 12号棟（全10棟）",
       "grade": null,
       "first_seen": "2026-09-30",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "active": true,
       "missed": 0
     },
     {
       "grade": "○",
       "first_seen": "2026-10-02",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-10-02",
@@ -1849,7 +1849,7 @@
     {
       "grade": "○",
       "first_seen": "2026-10-02",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-10-02",
@@ -1920,7 +1920,7 @@
     {
       "grade": null,
       "first_seen": "2026-10-02",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-10-02",
@@ -1984,7 +1984,7 @@
       "status": "match",
       "grade": "○",
       "first_seen": "2026-10-03",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-10-03",
@@ -2039,7 +2039,7 @@
       "status": "match",
       "grade": "◎",
       "first_seen": "2026-10-05",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-10-05",
@@ -2090,7 +2090,7 @@
       "status": "match",
       "grade": "○",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-10-19",
@@ -2125,7 +2125,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-10-19",
@@ -2160,7 +2160,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-10-19",
@@ -2203,7 +2203,7 @@
       "status": "reference",
       "grade": null,
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-10-19",
@@ -2240,7 +2240,7 @@
         },
         {
           "site": "三井のリハウス",
-          "url": "https://www.rehouse.co.jp/buy/kodate/bkdetail/FU1BGABB/"
+          "url": "https://www.rehouse.co.jp/buy/s_kodate/bkdetail/FU1BGABB/"
         },
         {
           "site": "アットホーム",
@@ -2250,7 +2250,7 @@
       "status": "match",
       "grade": "△",
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-10-21",
@@ -2300,14 +2300,14 @@
       "note": "価格が7,500万円を少し超える（惜しい）。延床125㎡は1階車庫10.93㎡を含む（居住部分は約114㎡）。土地74㎡・3階建て・南側4.5m道路。ハウスプラザ扱い／11/10 SUUMO（nc_21998223）・HOME'S（b-1373810001085）が404のため外し、SUUMOの新しい掲載（nc_22146712・7,990万円）を追加",
       "grade": null,
       "first_seen": "2026-10-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "active": true,
       "missed": 0
     },
     {
       "grade": "○",
       "first_seen": "2026-10-24",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-10-24",
@@ -2370,7 +2370,7 @@
     {
       "grade": "○",
       "first_seen": "2026-10-24",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-10-24",
@@ -2413,7 +2413,7 @@
     {
       "grade": null,
       "first_seen": "2026-10-24",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-10-24",
@@ -2448,7 +2448,7 @@
     {
       "grade": null,
       "first_seen": "2026-10-24",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-10-24",
@@ -2512,7 +2512,7 @@
       "status": "match",
       "grade": "○",
       "first_seen": "2026-10-25",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-10-25",
@@ -2555,7 +2555,7 @@
       "status": "match",
       "grade": "△",
       "first_seen": "2026-10-25",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-10-25",
@@ -2602,7 +2602,7 @@
       "status": "match",
       "grade": "○",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-10-27",
@@ -2641,7 +2641,7 @@
       "status": "match",
       "grade": "○",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-10-28",
@@ -2689,7 +2689,7 @@
       "note": "10/30 新着。中古（築2年半・注文住宅・木造3階）。角地、駐車2台、大型ルーフバルコニー",
       "grade": "○",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "active": true,
       "missed": 0,
       "price_history": [
@@ -2727,7 +2727,7 @@
       "status": "match",
       "grade": "◎",
       "first_seen": "2026-11-01",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-11-01",
@@ -2766,7 +2766,7 @@
       "status": "match",
       "grade": "○",
       "first_seen": "2026-11-01",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-11-01",
@@ -2809,7 +2809,7 @@
       "status": "reference",
       "grade": null,
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-11-06",
@@ -2849,7 +2849,7 @@
       "note": "11/8 新着。延床103.9㎡で110㎡に届かない。土地92.81㎡。駐車場の記載なし（要確認）。候補エリア外（鹿骨の西隣）／11/30 SUUMO（nc_22125983）が404で掲載元から外した（nc_22129610は掲載中）／12/2 東急リバブル（C4826YG49・11/30公開）にも7,198万円・103.90㎡で掲載",
       "grade": null,
       "first_seen": "2026-11-08",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "active": true,
       "missed": 0,
       "price_history": [
@@ -2887,7 +2887,7 @@
       "status": "match",
       "grade": "△",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-11-11",
@@ -2930,7 +2930,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-11-11",
@@ -2948,7 +2948,7 @@
     {
       "grade": null,
       "first_seen": "2026-11-15",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-11-15",
@@ -3016,7 +3016,7 @@
       "status": "match",
       "grade": "△",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-11-20",
@@ -3075,7 +3075,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-11-25",
@@ -3121,7 +3121,7 @@
       "note": "10/31 新着。価格が7,500万円を80万円超えるだけで、延床124㎡・4LDK。延床は1階車庫19.86㎡を含む。土地70㎡。東8m・北6m道路の角地、私道負担なし。木造3階建。駐車台数は要確認。近くのバス停は小73「共育プラザ南篠崎」（町丁目の代表点から約250m・目安）／11/24 SUUMOの詳細が404で確認できず（1回目）／11/25 SUUMO（nc_22039498）が404のまま。2日続けて確認できず掲載終了とした／11/27 アットホーム（6992903559）で同じ価格・延床で掲載中と確認し、掲載中に戻した（土地70.55㎡、2台分・電動シャッター車庫の記載）／11/30 SUUMO（nc_22039498・7,580万円・123.79㎡うち1階車庫19.86㎡）を掲載元に追加／12/5 SUUMO（nc_22039498）が404で外した（アットホームは7,580万円・123.79㎡で掲載中）／12/20 SUUMO（nc_22039498・車庫19.86㎡含む）でも掲載を確認",
       "grade": null,
       "first_seen": "2026-10-31",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "active": true,
       "missed": 0
     },
@@ -3153,7 +3153,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-12-01",
@@ -3196,7 +3196,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-12-03",
@@ -3214,7 +3214,7 @@
     {
       "grade": null,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-12-05",
@@ -3249,7 +3249,7 @@
     {
       "grade": null,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-12-05",
@@ -3284,7 +3284,7 @@
     {
       "grade": null,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-12-05",
@@ -3344,7 +3344,7 @@
       "status": "match",
       "grade": "◎",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-12-11",
@@ -3391,8 +3391,8 @@
         }
       ],
       "active": true,
-      "missed": 0,
-      "note": "延床109.5㎡でわずかに110㎡未満。小岩駅徒歩5分で価格は5,980万円と安い。候補エリア外／12/15 404になった掲載を外した（ほかの掲載は継続）"
+      "missed": 1,
+      "note": "延床109.5㎡でわずかに110㎡未満。小岩駅徒歩5分で価格は5,980万円と安い。候補エリア外／12/15 404になった掲載を外した（ほかの掲載は継続）／12/24 SUUMOの掲載（nc_21350634）が404、区全体の一覧にもなし（1回目）"
     },
     {
       "id": "shishibone4-126",
@@ -3422,7 +3422,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-12-13",
@@ -3457,7 +3457,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-12-14",
@@ -3492,7 +3492,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-12-15",
@@ -3527,7 +3527,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-12-16",
@@ -3562,7 +3562,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-12-18",
@@ -3601,7 +3601,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-12-19",
@@ -3636,7 +3636,7 @@
       "status": "match",
       "grade": "△",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-11-23",
@@ -3671,7 +3671,7 @@
       "status": "match",
       "grade": "○",
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "price_history": [
         {
           "date": "2026-10-16",
