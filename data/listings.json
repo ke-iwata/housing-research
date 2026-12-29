@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T09:45:00+09:00",
-  "summary": "今日の新着はありません。北小岩2丁目の全6棟（借地）が全体で5,190〜5,890万円に値下げされ、登録価格の上限を6,080→5,890万円にしました。江戸川1丁目の124.79㎡（6,780万円）と111.46㎡（7,480万円）は2日続けて見つからず、掲載終了にしました。イチオシは引き続き東小松川1丁目 122.96㎡・5,680万円（三井のリハウスにも新しく掲載）です。",
+  "updated_at": "2026-12-29T09:40:00+09:00",
+  "summary": "新着2件（一之江4丁目 125.68㎡・7,780万円が惜しい、春江町3丁目 102.26㎡・7,890万円が参考）。江戸川1丁目 124.79㎡（6,780万円・3LDK）がアットホームに再掲載されたので戻しました。値下げはなし。イチオシは引き続き東小松川1丁目 122.96㎡（5,680万円）と篠崎町4丁目 117.95㎡（5,890万円）。",
   "source_status": {
     "LIFULL HOME'S": "ok",
     "アットホーム": "ok",
@@ -42,7 +42,7 @@
       "status": "match",
       "grade": "○",
       "first_seen": "2026-09-25",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-09-25",
@@ -85,7 +85,7 @@
       "status": "reference",
       "grade": null,
       "first_seen": "2026-09-25",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-09-25",
@@ -136,7 +136,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-09-25",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-09-25",
@@ -203,7 +203,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-09-25",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-09-25",
@@ -270,7 +270,7 @@
       "status": "match",
       "grade": "△",
       "first_seen": "2026-09-25",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-09-25",
@@ -321,7 +321,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-09-25",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-09-25",
@@ -372,7 +372,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-09-25",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-09-25",
@@ -431,7 +431,7 @@
       "status": "reference",
       "grade": null,
       "first_seen": "2026-09-25",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-09-25",
@@ -490,7 +490,7 @@
       "status": "match",
       "grade": "○",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -529,7 +529,7 @@
       "status": "match",
       "grade": "○",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -592,7 +592,7 @@
       "status": "match",
       "grade": "○",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -671,7 +671,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -726,7 +726,7 @@
       "status": "match",
       "grade": "◎",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -781,7 +781,7 @@
       "status": "match",
       "grade": "○",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -836,7 +836,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -887,7 +887,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -946,7 +946,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -1001,7 +1001,7 @@
       "status": "match",
       "grade": "○",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -1060,7 +1060,7 @@
       "status": "match",
       "grade": "○",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -1119,7 +1119,7 @@
       "status": "match",
       "grade": "○",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -1158,7 +1158,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -1201,7 +1201,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -1240,7 +1240,7 @@
       "status": "match",
       "grade": "◎",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -1262,7 +1262,7 @@
     {
       "grade": null,
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -1313,7 +1313,7 @@
     {
       "grade": "○",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -1348,7 +1348,7 @@
     {
       "grade": "○",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -1383,7 +1383,7 @@
     {
       "grade": null,
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -1430,7 +1430,7 @@
     {
       "grade": null,
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-09-26",
@@ -1474,7 +1474,7 @@
       "bus": null,
       "grade": "○",
       "first_seen": "2026-09-27",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-09-27",
@@ -1513,7 +1513,7 @@
       "bus": "「北篠崎」停 徒歩6分（系統名は記載なし）",
       "grade": null,
       "first_seen": "2026-09-27",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-09-27",
@@ -1548,7 +1548,7 @@
       "bus": null,
       "grade": null,
       "first_seen": "2026-09-27",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-09-27",
@@ -1615,7 +1615,7 @@
       "bus": null,
       "grade": null,
       "first_seen": "2026-09-27",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-09-27",
@@ -1697,14 +1697,14 @@
       "note": "9/30 新着。延床100.59㎡が惜しい（延床のみ外れる）。土地103㎡・駐車2台・南側道路。篠崎駅圏で南篠崎町の隣。日建 第11期プレミアムガーデンコート篠崎 12号棟（全10棟）",
       "grade": null,
       "first_seen": "2026-09-30",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "active": true,
       "missed": 0
     },
     {
       "grade": "○",
       "first_seen": "2026-10-02",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-10-02",
@@ -1747,7 +1747,7 @@
     {
       "grade": "○",
       "first_seen": "2026-10-02",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-10-02",
@@ -1847,7 +1847,7 @@
       "status": "match",
       "grade": "○",
       "first_seen": "2026-10-03",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-10-03",
@@ -1902,7 +1902,7 @@
       "status": "match",
       "grade": "◎",
       "first_seen": "2026-10-05",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-10-05",
@@ -1953,7 +1953,7 @@
       "status": "match",
       "grade": "○",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-10-19",
@@ -1988,7 +1988,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-10-19",
@@ -2023,7 +2023,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-10-19",
@@ -2066,7 +2066,7 @@
       "status": "reference",
       "grade": null,
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-10-19",
@@ -2113,7 +2113,7 @@
       "status": "match",
       "grade": "△",
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-10-21",
@@ -2163,14 +2163,14 @@
       "note": "価格が7,500万円を少し超える（惜しい）。延床125㎡は1階車庫10.93㎡を含む（居住部分は約114㎡）。土地74㎡・3階建て・南側4.5m道路。ハウスプラザ扱い／11/10 SUUMO（nc_21998223）・HOME'S（b-1373810001085）が404のため外し、SUUMOの新しい掲載（nc_22146712・7,990万円）を追加",
       "grade": null,
       "first_seen": "2026-10-23",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "active": true,
       "missed": 0
     },
     {
       "grade": "○",
       "first_seen": "2026-10-24",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-10-24",
@@ -2225,7 +2225,7 @@
     {
       "grade": "○",
       "first_seen": "2026-10-24",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-10-24",
@@ -2268,7 +2268,7 @@
     {
       "grade": null,
       "first_seen": "2026-10-24",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-10-24",
@@ -2303,7 +2303,7 @@
     {
       "grade": null,
       "first_seen": "2026-10-24",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-10-24",
@@ -2367,7 +2367,7 @@
       "status": "match",
       "grade": "○",
       "first_seen": "2026-10-25",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-10-25",
@@ -2410,7 +2410,7 @@
       "status": "match",
       "grade": "△",
       "first_seen": "2026-10-25",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-10-25",
@@ -2457,7 +2457,7 @@
       "status": "match",
       "grade": "○",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-10-27",
@@ -2500,7 +2500,7 @@
       "status": "match",
       "grade": "○",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-10-28",
@@ -2548,7 +2548,7 @@
       "note": "10/30 新着。中古（築2年半・注文住宅・木造3階）。角地、駐車2台、大型ルーフバルコニー",
       "grade": "○",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "active": true,
       "missed": 0,
       "price_history": [
@@ -2586,7 +2586,7 @@
       "status": "match",
       "grade": "◎",
       "first_seen": "2026-11-01",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-11-01",
@@ -2625,7 +2625,7 @@
       "status": "match",
       "grade": "○",
       "first_seen": "2026-11-01",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-11-01",
@@ -2668,7 +2668,7 @@
       "status": "reference",
       "grade": null,
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-11-06",
@@ -2708,7 +2708,7 @@
       "note": "11/8 新着。延床103.9㎡で110㎡に届かない。土地92.81㎡。駐車場の記載なし（要確認）。候補エリア外（鹿骨の西隣）／11/30 SUUMO（nc_22125983）が404で掲載元から外した（nc_22129610は掲載中）／12/2 東急リバブル（C4826YG49・11/30公開）にも7,198万円・103.90㎡で掲載",
       "grade": null,
       "first_seen": "2026-11-08",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "active": true,
       "missed": 0,
       "price_history": [
@@ -2746,7 +2746,7 @@
       "status": "match",
       "grade": "△",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-11-11",
@@ -2789,7 +2789,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-11-11",
@@ -2811,7 +2811,7 @@
     {
       "grade": null,
       "first_seen": "2026-11-15",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-11-15",
@@ -2879,7 +2879,7 @@
       "status": "match",
       "grade": "△",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-11-20",
@@ -2930,7 +2930,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-11-25",
@@ -2976,7 +2976,7 @@
       "note": "10/31 新着。価格が7,500万円を80万円超えるだけで、延床124㎡・4LDK。延床は1階車庫19.86㎡を含む。土地70㎡。東8m・北6m道路の角地、私道負担なし。木造3階建。駐車台数は要確認。近くのバス停は小73「共育プラザ南篠崎」（町丁目の代表点から約250m・目安）／11/24 SUUMOの詳細が404で確認できず（1回目）／11/25 SUUMO（nc_22039498）が404のまま。2日続けて確認できず掲載終了とした／11/27 アットホーム（6992903559）で同じ価格・延床で掲載中と確認し、掲載中に戻した（土地70.55㎡、2台分・電動シャッター車庫の記載）／11/30 SUUMO（nc_22039498・7,580万円・123.79㎡うち1階車庫19.86㎡）を掲載元に追加／12/5 SUUMO（nc_22039498）が404で外した（アットホームは7,580万円・123.79㎡で掲載中）／12/20 SUUMO（nc_22039498・車庫19.86㎡含む）でも掲載を確認",
       "grade": null,
       "first_seen": "2026-10-31",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "active": true,
       "missed": 0
     },
@@ -3008,7 +3008,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-12-01",
@@ -3047,7 +3047,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-12-03",
@@ -3065,7 +3065,7 @@
     {
       "grade": null,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-12-05",
@@ -3100,7 +3100,7 @@
     {
       "grade": null,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-12-05",
@@ -3135,7 +3135,7 @@
     {
       "grade": null,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-12-05",
@@ -3195,7 +3195,7 @@
       "status": "match",
       "grade": "◎",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-12-11",
@@ -3238,7 +3238,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-12-13",
@@ -3268,12 +3268,16 @@
         {
           "site": "SUUMO",
           "url": "https://suumo.jp/ikkodate/tokyo/sc_edogawa/nc_22409170/"
+        },
+        {
+          "site": "アットホーム",
+          "url": "https://www.athome.co.jp/kodate/1183996737/"
         }
       ],
       "status": "near",
       "grade": null,
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-12-14",
@@ -3282,7 +3286,7 @@
       ],
       "active": true,
       "missed": 0,
-      "note": "12/14 新着。全5棟のうち販売4戸（ハウスプラザ・木造2階建て・4LDK）。登録は4号棟（7,190万円・延床103.91㎡・土地134㎡）。ほかは2号棟 6,990万円・102.47㎡・土地100.2㎡、3号棟 7,390万円・98.53㎡・土地117.53㎡、5号棟 7,390万円・102.67㎡・土地121.07㎡。延床が110㎡に届かないので惜しい。土地が100〜134㎡と広い。駐車場要確認（記載なし）。私道持分あり。HOME'Sには未掲載"
+      "note": "12/14 新着。全5棟のうち販売4戸（ハウスプラザ・木造2階建て・4LDK）。登録は4号棟（7,190万円・延床103.91㎡・土地134㎡）。ほかは2号棟 6,990万円・102.47㎡・土地100.2㎡、3号棟 7,390万円・98.53㎡・土地117.53㎡、5号棟 7,390万円・102.67㎡・土地121.07㎡。延床が110㎡に届かないので惜しい。土地が100〜134㎡と広い。駐車場要確認（記載なし）。私道持分あり。HOME'Sには未掲載／12/29 アットホーム（1183996737）に2号棟（6,990万円・102.47㎡・土地100.2㎡）が掲載。駐車場「有・無料」の表示があり掲載元に追加（台数は要確認）"
     },
     {
       "id": "hirai7-112",
@@ -3308,7 +3312,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-12-15",
@@ -3343,7 +3347,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-12-16",
@@ -3378,7 +3382,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-12-18",
@@ -3421,7 +3425,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-12-19",
@@ -3456,7 +3460,7 @@
       "status": "match",
       "grade": "△",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-11-23",
@@ -3491,7 +3495,7 @@
       "status": "match",
       "grade": "○",
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-10-16",
@@ -3526,7 +3530,7 @@
       "status": "match",
       "grade": "◎",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-12-25",
@@ -3569,7 +3573,7 @@
       "status": "match",
       "grade": "○",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-12-26",
@@ -3604,7 +3608,7 @@
       "status": "near",
       "grade": null,
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-12-26",
@@ -3618,7 +3622,7 @@
     {
       "grade": "◎",
       "first_seen": "2026-11-15",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-11-15",
@@ -3686,7 +3690,7 @@
       "status": "match",
       "grade": "○",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "price_history": [
         {
           "date": "2026-12-27",
@@ -3696,6 +3700,123 @@
       "active": true,
       "missed": 0,
       "note": "全2棟の1号棟（3階建て）。2号棟は81㎡・6,190万円で条件外。「全号棟車庫あり」の記載。仲介はハウスプラザ篠崎店、情報提供日12/26。候補エリアの外だが、東小松川一丁目のバス停（新小21・錦25など）が近い"
+    },
+    {
+      "id": "edogawa1-124",
+      "address": "東京都江戸川区江戸川1丁目",
+      "town": "江戸川",
+      "zone": "first",
+      "lat": 35.689138,
+      "lng": 139.90533,
+      "price_man": 6780,
+      "building_m2": 124.79,
+      "land_m2": 149.37,
+      "layout": "3LDK",
+      "parking": "1台以上（無料・アットホーム表示「駐車場 有」。以前は2台可カースペースの表示）",
+      "access": "都営新宿線 瑞江駅 徒歩16分",
+      "bus": null,
+      "completion": "2026年7月（完成済）",
+      "sources": [
+        {
+          "site": "アットホーム",
+          "url": "https://www.athome.co.jp/kodate/1182573634/"
+        }
+      ],
+      "status": "near",
+      "grade": null,
+      "first_seen": "2026-09-26",
+      "last_seen": "2026-12-29",
+      "price_history": [
+        {
+          "date": "2026-09-26",
+          "price_man": 6980
+        },
+        {
+          "date": "2026-11-10",
+          "price_man": 6780
+        }
+      ],
+      "active": true,
+      "missed": 0,
+      "note": "3LDK（納戸なし）のみ条件外。延床125㎡・土地149㎡と広く価格も7,000万円以下／11/10 値下げ（6,980→6,780万円・HOME'S「1日前 価格更新」・SUUMO 2件で確認）／11/11 HOME'Sの掲載が404で掲載元から外した（他の掲載元は掲載中）／11/14 三井のリハウスに新しい物件番号で掲載（C号棟・6,780万円・4LDK表記・土地149.37㎡）／11/20 SUUMO（nc_20501251）が一覧から消えたので掲載元から外した（他の掲載元は掲載中）／12/25 SUUMO（nc_22145992）とHOME'S（b-1402480027285）のページが404になったので外し、HOME'Sの別の掲載（b-35010990000070・延床124.79㎡・土地149.37㎡）を追加。アットホーム・三井のリハウスは掲載中／12/27 HOME'S（b-35010990000070）が一覧から消えて検索画面に転送、アットホーム（1107038314）が404、三井のリハウス（FU1BGAB4）が掲載終了の表示。どのサイトでも見つからず（1回目）／12/28 2日続けてどのサイトでも見つからず掲載終了扱い（HOME'S・アットホームは404）／12/29 アットホームに新しい物件番号（1182573634）で再掲載（6,780万円・3LDK・延床124.79㎡・土地149.37㎡・2026年7月築）。掲載終了から戻した"
+    },
+    {
+      "id": "ichinoe4-125",
+      "address": "東京都江戸川区一之江4丁目",
+      "town": "一之江",
+      "zone": "other",
+      "lat": 35.690067,
+      "lng": 139.880936,
+      "price_man": 7780,
+      "building_m2": 125.68,
+      "land_m2": 74.0,
+      "layout": "3LDK+納戸",
+      "parking": "1台（無料・アットホーム表示）",
+      "access": "都営新宿線 一之江駅 徒歩10〜12分",
+      "bus": "都営バス「一之江五丁目」停 約150m（新小22・新小29・亀26・平23。朝7〜8時台 約71本）※町丁目の代表点からの概略",
+      "completion": "2027年5月",
+      "sources": [
+        {
+          "site": "SUUMO",
+          "url": "https://suumo.jp/ikkodate/tokyo/sc_edogawa/nc_22526621/"
+        },
+        {
+          "site": "アットホーム",
+          "url": "https://www.athome.co.jp/kodate/6993243906/"
+        }
+      ],
+      "status": "near",
+      "price_history": [
+        {
+          "date": "2026-12-29",
+          "price_man": 7780
+        }
+      ],
+      "note": "12/29 新着。価格が7,500万円を280万円超えるだけで、延床125.68㎡・3SLDKは条件内。木造3階建て・土地74㎡と狭め。北側4m公道。長期優良住宅・耐震等級3。候補エリア外（一之江駅圏）。SUUMOには駐車場の記載がなく、アットホームは「駐車場 有 無料」",
+      "grade": null,
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "active": true,
+      "missed": 0
+    },
+    {
+      "id": "harue3-102",
+      "address": "東京都江戸川区春江町3丁目",
+      "town": "春江町",
+      "zone": "reserve",
+      "lat": 35.691691,
+      "lng": 139.887355,
+      "price_man": 7890,
+      "building_m2": 102.26,
+      "land_m2": 111.38,
+      "layout": "3LDK+納戸",
+      "parking": "2台（車庫）",
+      "access": "都営新宿線 瑞江駅 徒歩14分",
+      "bus": "京成バス 小76「春江町三丁目」停 約160m（朝7〜8時台 約10本）※町丁目の代表点からの概略。SUUMOの交通欄は「瑞江斎場」停 徒歩2分",
+      "completion": "2027年3月",
+      "sources": [
+        {
+          "site": "SUUMO",
+          "url": "https://suumo.jp/ikkodate/tokyo/sc_edogawa/nc_22530319/"
+        },
+        {
+          "site": "アットホーム",
+          "url": "https://www.athome.co.jp/kodate/1026144092/"
+        }
+      ],
+      "status": "reference",
+      "price_history": [
+        {
+          "date": "2026-12-29",
+          "price_man": 7890
+        }
+      ],
+      "note": "12/29 新着。価格（7,890万円）と延床（102.26㎡）の2つが条件から外れるので参考。土地111㎡・車庫2台・木造2階建て・南西6.6m公道・南側が公園。長期優良住宅・耐震等級3",
+      "grade": null,
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "active": true,
+      "missed": 0
     }
   ],
   "ended": [
@@ -5986,54 +6107,6 @@
       "status": "near",
       "note": "中古（2006年築・3階建て）だが条件は良いので候補に追加。引渡は2027年5月下旬以降／10/11 三井のリハウスの一覧には出ないが、詳細ページは5,480万円で掲載中／10/16 リハウスのURLを中古戸建のページ（/buy/kodate/）に修正／12/26 三井のリハウス（FU1BRA02・唯一の掲載元）が「掲載が終了したか、成約済み」表示に変わった（1回目の未検出）／12/27 2日続けて見つからず（三井のリハウス FU1BRA02 は掲載終了の表示）",
       "ended_on": "2026-12-27"
-    },
-    {
-      "id": "edogawa1-124",
-      "address": "東京都江戸川区江戸川1丁目",
-      "town": "江戸川",
-      "zone": "first",
-      "lat": 35.689138,
-      "lng": 139.90533,
-      "price_man": 6780,
-      "building_m2": 124.79,
-      "land_m2": 149.37,
-      "layout": "3LDK",
-      "parking": "2台可（カースペース）",
-      "access": "都営新宿線 瑞江駅 徒歩16分",
-      "bus": null,
-      "completion": "2026年7月（完成済）",
-      "sources": [
-        {
-          "site": "アットホーム",
-          "url": "https://www.athome.co.jp/kodate/1107038314/"
-        },
-        {
-          "site": "三井のリハウス",
-          "url": "https://www.rehouse.co.jp/buy/s_kodate/bkdetail/FU1BGAB4/"
-        },
-        {
-          "site": "LIFULL HOME'S",
-          "url": "https://www.homes.co.jp/kodate/b-35010990000070/"
-        }
-      ],
-      "status": "near",
-      "grade": null,
-      "first_seen": "2026-09-26",
-      "last_seen": "2026-12-26",
-      "price_history": [
-        {
-          "date": "2026-09-26",
-          "price_man": 6980
-        },
-        {
-          "date": "2026-11-10",
-          "price_man": 6780
-        }
-      ],
-      "active": false,
-      "missed": 2,
-      "note": "3LDK（納戸なし）のみ条件外。延床125㎡・土地149㎡と広く価格も7,000万円以下／11/10 値下げ（6,980→6,780万円・HOME'S「1日前 価格更新」・SUUMO 2件で確認）／11/11 HOME'Sの掲載が404で掲載元から外した（他の掲載元は掲載中）／11/14 三井のリハウスに新しい物件番号で掲載（C号棟・6,780万円・4LDK表記・土地149.37㎡）／11/20 SUUMO（nc_20501251）が一覧から消えたので掲載元から外した（他の掲載元は掲載中）／12/25 SUUMO（nc_22145992）とHOME'S（b-1402480027285）のページが404になったので外し、HOME'Sの別の掲載（b-35010990000070・延床124.79㎡・土地149.37㎡）を追加。アットホーム・三井のリハウスは掲載中／12/27 HOME'S（b-35010990000070）が一覧から消えて検索画面に転送、アットホーム（1107038314）が404、三井のリハウス（FU1BGAB4）が掲載終了の表示。どのサイトでも見つからず（1回目）／12/28 2日続けてどのサイトでも見つからず掲載終了扱い（HOME'S・アットホームは404）",
-      "ended_on": "2026-12-28"
     },
     {
       "id": "edogawa1-111",
