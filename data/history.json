@@ -889,5 +889,14 @@
     "new": 1,
     "median_price_match": 6698.5,
     "median_unit_price": 61.65
+  },
+  {
+    "date": "2027-01-02",
+    "total": 86,
+    "match": 38,
+    "near": 37,
+    "new": 0,
+    "median_price_match": 6698.5,
+    "median_unit_price": 61.65
   }
 ]
